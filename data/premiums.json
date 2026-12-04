@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-03T23:00:01Z",
+  "updated_at": "2026-12-04T23:00:02Z",
   "trades": [
+    {
+      "premium": 8,
+      "fiat_code": "EUR",
+      "btc_price": 48020,
+      "timestamp": "2026-12-04T20:12:18Z"
+    },
+    {
+      "premium": 5,
+      "fiat_code": "EUR",
+      "btc_price": 47987,
+      "timestamp": "2026-12-04T19:03:26Z"
+    },
+    {
+      "premium": 8,
+      "fiat_code": "EUR",
+      "btc_price": 49581,
+      "timestamp": "2026-12-04T18:50:16Z"
+    },
+    {
+      "premium": 5,
+      "fiat_code": "EUR",
+      "btc_price": 49639,
+      "timestamp": "2026-12-04T17:40:15Z"
+    },
+    {
+      "premium": 0,
+      "fiat_code": "EUR",
+      "btc_price": 62215,
+      "timestamp": "2026-12-04T17:19:21Z"
+    },
+    {
+      "premium": 8,
+      "fiat_code": "EUR",
+      "btc_price": 50022,
+      "timestamp": "2026-12-04T17:15:03Z"
+    },
+    {
+      "premium": 8,
+      "fiat_code": "EUR",
+      "btc_price": 51326,
+      "timestamp": "2026-12-04T10:49:10Z"
+    },
+    {
+      "premium": 6,
+      "fiat_code": "EUR",
+      "btc_price": 50900,
+      "timestamp": "2026-12-04T10:47:37Z"
+    },
+    {
+      "premium": 8,
+      "fiat_code": "EUR",
+      "btc_price": 51603,
+      "timestamp": "2026-12-04T08:28:43Z"
+    },
     {
       "premium": 4,
       "fiat_code": "EUR",
@@ -1758,75 +1812,9 @@
       "fiat_code": "EUR",
       "btc_price": 70120,
       "timestamp": "2026-11-05T07:56:37Z"
-    },
-    {
-      "premium": 1,
-      "fiat_code": "EUR",
-      "btc_price": 71538,
-      "timestamp": "2026-11-04T20:41:04Z"
-    },
-    {
-      "premium": 5,
-      "fiat_code": "EUR",
-      "btc_price": 74650,
-      "timestamp": "2026-11-04T18:50:50Z"
-    },
-    {
-      "premium": 5,
-      "fiat_code": "EUR",
-      "btc_price": 74731,
-      "timestamp": "2026-11-04T17:21:09Z"
-    },
-    {
-      "premium": 4,
-      "fiat_code": "EUR",
-      "btc_price": 74142,
-      "timestamp": "2026-11-04T15:39:29Z"
-    },
-    {
-      "premium": 1,
-      "fiat_code": "EUR",
-      "btc_price": 71729,
-      "timestamp": "2026-11-04T13:37:11Z"
-    },
-    {
-      "premium": 0,
-      "fiat_code": "EUR",
-      "btc_price": 69548,
-      "timestamp": "2026-11-04T11:00:51Z"
-    },
-    {
-      "premium": 3,
-      "fiat_code": "EUR",
-      "btc_price": 71525,
-      "timestamp": "2026-11-04T10:40:08Z"
-    },
-    {
-      "premium": 3,
-      "fiat_code": "EUR",
-      "btc_price": 71729,
-      "timestamp": "2026-11-04T09:54:46Z"
-    },
-    {
-      "premium": 2,
-      "fiat_code": "EUR",
-      "btc_price": 70867,
-      "timestamp": "2026-11-04T09:30:23Z"
-    },
-    {
-      "premium": 4,
-      "fiat_code": "EUR",
-      "btc_price": 72459,
-      "timestamp": "2026-11-04T07:54:29Z"
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-04",
-      "avg_premium": 2.8,
-      "avg_btc_price": 72292,
-      "trades": 10
-    },
     {
       "date": "2026-11-05",
       "avg_premium": 4,
@@ -2000,29 +1988,35 @@
       "avg_premium": 4.2,
       "avg_btc_price": 52649,
       "trades": 20
+    },
+    {
+      "date": "2026-12-04",
+      "avg_premium": 6.2,
+      "avg_btc_price": 51255,
+      "trades": 9
     }
   ],
   "stats": {
-    "avg_premium_24h": 4.2,
-    "avg_premium_7d": 3.9,
-    "avg_premium_30d": 4.1,
-    "trades_24h": 20,
-    "trades_7d": 91,
-    "trades_30d": 303,
-    "last_btc_price": 52194
+    "avg_premium_24h": 6.2,
+    "avg_premium_7d": 3.8,
+    "avg_premium_30d": 4.2,
+    "trades_24h": 9,
+    "trades_7d": 86,
+    "trades_30d": 302,
+    "last_btc_price": 50022
   },
   "payment_methods": [
     {
       "method": "Bizum",
-      "count": 109
+      "count": 107
     },
     {
       "method": "SEPA Instant",
-      "count": 101
+      "count": 100
     },
     {
       "method": "HalCash",
-      "count": 91
+      "count": 93
     },
     {
       "method": "Wise",
@@ -2030,11 +2024,11 @@
     },
     {
       "method": "Revolut",
-      "count": 80
+      "count": 79
     },
     {
       "method": "Otros",
-      "count": 71
+      "count": 70
     },
     {
       "method": "Cash",

@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-09T23:00:02Z",
+  "updated_at": "2026-12-10T23:00:01Z",
   "trades": [
+    {
+      "premium": 5,
+      "fiat_code": "EUR",
+      "btc_price": 46561,
+      "timestamp": "2026-12-10T19:45:30Z"
+    },
+    {
+      "premium": 8,
+      "fiat_code": "EUR",
+      "btc_price": 47971,
+      "timestamp": "2026-12-10T17:47:42Z"
+    },
+    {
+      "premium": 5,
+      "fiat_code": "EUR",
+      "btc_price": 46739,
+      "timestamp": "2026-12-10T13:12:48Z"
+    },
+    {
+      "premium": 8,
+      "fiat_code": "EUR",
+      "btc_price": 48075,
+      "timestamp": "2026-12-10T12:36:41Z"
+    },
+    {
+      "premium": 5,
+      "fiat_code": "EUR",
+      "btc_price": 46504,
+      "timestamp": "2026-12-10T09:16:29Z"
+    },
+    {
+      "premium": 6,
+      "fiat_code": "EUR",
+      "btc_price": 47280,
+      "timestamp": "2026-12-10T07:57:36Z"
+    },
+    {
+      "premium": 10,
+      "fiat_code": "EUR",
+      "btc_price": 48850,
+      "timestamp": "2026-12-09T19:37:28Z"
+    },
     {
       "premium": 5,
       "fiat_code": "EUR",
@@ -1752,75 +1794,9 @@
       "fiat_code": "EUR",
       "btc_price": 66853,
       "timestamp": "2026-11-11T08:00:18Z"
-    },
-    {
-      "premium": 5,
-      "fiat_code": "EUR",
-      "btc_price": 69479,
-      "timestamp": "2026-11-10T19:30:03Z"
-    },
-    {
-      "premium": 5,
-      "fiat_code": "EUR",
-      "btc_price": 69204,
-      "timestamp": "2026-11-10T16:15:40Z"
-    },
-    {
-      "premium": 5,
-      "fiat_code": "EUR",
-      "btc_price": 69236,
-      "timestamp": "2026-11-10T15:57:23Z"
-    },
-    {
-      "premium": 5,
-      "fiat_code": "EUR",
-      "btc_price": 69154,
-      "timestamp": "2026-11-10T15:49:02Z"
-    },
-    {
-      "premium": 4,
-      "fiat_code": "EUR",
-      "btc_price": 69008,
-      "timestamp": "2026-11-10T14:52:09Z"
-    },
-    {
-      "premium": 4,
-      "fiat_code": "EUR",
-      "btc_price": 69168,
-      "timestamp": "2026-11-10T14:42:44Z"
-    },
-    {
-      "premium": 4,
-      "fiat_code": "EUR",
-      "btc_price": 68787,
-      "timestamp": "2026-11-10T14:33:55Z"
-    },
-    {
-      "premium": 4,
-      "fiat_code": "EUR",
-      "btc_price": 68920,
-      "timestamp": "2026-11-10T11:08:06Z"
-    },
-    {
-      "premium": 4,
-      "fiat_code": "EUR",
-      "btc_price": 69008,
-      "timestamp": "2026-11-10T11:08:06Z"
-    },
-    {
-      "premium": 4,
-      "fiat_code": "EUR",
-      "btc_price": 69102,
-      "timestamp": "2026-11-10T08:40:58Z"
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-10",
-      "avg_premium": 4.4,
-      "avg_btc_price": 69107,
-      "trades": 10
-    },
     {
       "date": "2026-11-11",
       "avg_premium": 3.8,
@@ -1991,44 +1967,50 @@
     },
     {
       "date": "2026-12-09",
-      "avg_premium": 5.3,
-      "avg_btc_price": 48557,
-      "trades": 7
+      "avg_premium": 5.9,
+      "avg_btc_price": 48594,
+      "trades": 8
+    },
+    {
+      "date": "2026-12-10",
+      "avg_premium": 6.2,
+      "avg_btc_price": 47188,
+      "trades": 6
     }
   ],
   "stats": {
-    "avg_premium_24h": 5.3,
-    "avg_premium_7d": 5.7,
-    "avg_premium_30d": 4.6,
-    "trades_24h": 7,
-    "trades_7d": 67,
-    "trades_30d": 302,
-    "last_btc_price": 48244
+    "avg_premium_24h": 6.2,
+    "avg_premium_7d": 6.4,
+    "avg_premium_30d": 4.7,
+    "trades_24h": 6,
+    "trades_7d": 54,
+    "trades_30d": 299,
+    "last_btc_price": 47280
   },
   "payment_methods": [
     {
-      "method": "SEPA Instant",
-      "count": 103
+      "method": "Bizum",
+      "count": 106
     },
     {
-      "method": "Bizum",
-      "count": 103
+      "method": "SEPA Instant",
+      "count": 101
     },
     {
       "method": "HalCash",
-      "count": 99
+      "count": 95
     },
     {
       "method": "Wise",
-      "count": 85
+      "count": 86
     },
     {
       "method": "Revolut",
-      "count": 80
+      "count": 82
     },
     {
       "method": "Otros",
-      "count": 62
+      "count": 66
     },
     {
       "method": "Transferencia Bancaria",

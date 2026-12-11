@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-10T23:00:01Z",
+  "updated_at": "2026-12-11T23:00:01Z",
   "trades": [
+    {
+      "premium": 0,
+      "fiat_code": "EUR",
+      "btc_price": 42985,
+      "timestamp": "2026-12-11T16:56:04Z"
+    },
+    {
+      "premium": 0,
+      "fiat_code": "EUR",
+      "btc_price": 43189,
+      "timestamp": "2026-12-11T16:56:04Z"
+    },
+    {
+      "premium": 5,
+      "fiat_code": "EUR",
+      "btc_price": 45888,
+      "timestamp": "2026-12-11T12:01:58Z"
+    },
+    {
+      "premium": 10,
+      "fiat_code": "EUR",
+      "btc_price": 48122,
+      "timestamp": "2026-12-11T08:50:48Z"
+    },
     {
       "premium": 5,
       "fiat_code": "EUR",
@@ -1740,69 +1764,9 @@
       "fiat_code": "EUR",
       "btc_price": 64942,
       "timestamp": "2026-11-12T04:37:15Z"
-    },
-    {
-      "premium": 4,
-      "fiat_code": "EUR",
-      "btc_price": 69051,
-      "timestamp": "2026-11-11T21:17:50Z"
-    },
-    {
-      "premium": 5,
-      "fiat_code": "EUR",
-      "btc_price": 70367,
-      "timestamp": "2026-11-11T16:45:54Z"
-    },
-    {
-      "premium": 3,
-      "fiat_code": "EUR",
-      "btc_price": 68821,
-      "timestamp": "2026-11-11T16:32:31Z"
-    },
-    {
-      "premium": 0,
-      "fiat_code": "BTC",
-      "btc_price": 100200000,
-      "timestamp": "2026-11-11T15:19:10Z"
-    },
-    {
-      "premium": 3,
-      "fiat_code": "EUR",
-      "btc_price": 68324,
-      "timestamp": "2026-11-11T15:00:27Z"
-    },
-    {
-      "premium": 10,
-      "fiat_code": "EUR",
-      "btc_price": 74092,
-      "timestamp": "2026-11-11T13:13:20Z"
-    },
-    {
-      "premium": 9,
-      "fiat_code": "EUR",
-      "btc_price": 73217,
-      "timestamp": "2026-11-11T13:11:39Z"
-    },
-    {
-      "premium": 0,
-      "fiat_code": "EUR",
-      "btc_price": 66163,
-      "timestamp": "2026-11-11T08:45:08Z"
-    },
-    {
-      "premium": 0,
-      "fiat_code": "EUR",
-      "btc_price": 66853,
-      "timestamp": "2026-11-11T08:00:18Z"
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-11",
-      "avg_premium": 3.8,
-      "avg_btc_price": 69611,
-      "trades": 9
-    },
     {
       "date": "2026-11-12",
       "avg_premium": 4,
@@ -1976,25 +1940,31 @@
       "avg_premium": 6.2,
       "avg_btc_price": 47188,
       "trades": 6
+    },
+    {
+      "date": "2026-12-11",
+      "avg_premium": 3.8,
+      "avg_btc_price": 45046,
+      "trades": 4
     }
   ],
   "stats": {
-    "avg_premium_24h": 6.2,
-    "avg_premium_7d": 6.4,
+    "avg_premium_24h": 3.8,
+    "avg_premium_7d": 6.2,
     "avg_premium_30d": 4.7,
-    "trades_24h": 6,
-    "trades_7d": 54,
-    "trades_30d": 299,
-    "last_btc_price": 47280
+    "trades_24h": 4,
+    "trades_7d": 48,
+    "trades_30d": 294,
+    "last_btc_price": 45888
   },
   "payment_methods": [
     {
       "method": "Bizum",
-      "count": 106
+      "count": 101
     },
     {
       "method": "SEPA Instant",
-      "count": 101
+      "count": 97
     },
     {
       "method": "HalCash",
@@ -2002,15 +1972,15 @@
     },
     {
       "method": "Wise",
-      "count": 86
+      "count": 85
     },
     {
       "method": "Revolut",
-      "count": 82
+      "count": 80
     },
     {
       "method": "Otros",
-      "count": 66
+      "count": 64
     },
     {
       "method": "Transferencia Bancaria",

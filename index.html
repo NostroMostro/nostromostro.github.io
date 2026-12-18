@@ -289,42 +289,84 @@
   <section id="mercado" style="background: var(--bg-secondary);">
     <div class="container">
       <h2 class="section-title">Estado del mercado</h2>
-      <p class="section-subtitle">Premiums de los ultimos intercambios realizados en NostroMostro.</p>
-      <div class="market-stats-row fade-in" id="market-stats">
-        <div class="stat-item">
-          <span class="stat-label">Premium 24h</span>
-          <span class="stat-value" id="stat-24h">--</span>
+      <p class="section-subtitle">Consulta el precio y las órdenes de NostroMostro tal y como se publican en Nostr.</p>
+
+      <div class="market-panel fade-in">
+        <div class="market-panel-text">
+          <h3 class="market-panel-title">El mercado de NostroMostro, en directo</h3>
+          <p class="market-panel-lead">tasaK lee las órdenes de NostroMostro directamente de los relays de Nostr, sin servidores intermedios. Cada orden es un evento firmado por el nodo, así que cualquiera puede comprobar lo que ves.</p>
+          <dl class="market-views">
+            <div class="market-view">
+              <dt>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="21"/><rect x="4" y="7" width="4" height="8" rx="1"/><line x1="12" y1="2" x2="12" y2="18"/><rect x="10" y="5" width="4" height="7" rx="1"/><line x1="18" y1="6" x2="18" y2="22"/><rect x="16" y="10" width="4" height="8" rx="1"/></svg>
+                Precio
+              </dt>
+              <dd>Velas y precio ponderado por el volumen de cada intercambio.</dd>
+            </div>
+            <div class="market-view">
+              <dt>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20c4 0 6-9 9-14"/><path d="M22 20c-4 0-6-9-9-14"/><line x1="2" y1="20" x2="22" y2="20"/></svg>
+                Profundidad
+              </dt>
+              <dd>Cuánta liquidez hay a cada precio, entre compras y ventas.</dd>
+            </div>
+            <div class="market-view">
+              <dt>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                Órdenes
+              </dt>
+              <dd>Libro de órdenes abiertas e historial de las completadas.</dd>
+            </div>
+          </dl>
+          <a class="btn btn-primary market-cta" href="https://tasak.app/?mostro=0000cc02101ec29eea9ce623258752b9d7da66c27845ed26846dd0b0fc736b40" target="_blank" rel="noopener">Abrir el mercado en tasaK</a>
         </div>
-        <span class="stat-divider"></span>
-        <div class="stat-item">
-          <span class="stat-label">Premium 7d</span>
-          <span class="stat-value" id="stat-7d">--</span>
-        </div>
-        <span class="stat-divider"></span>
-        <div class="stat-item">
-          <span class="stat-label">Trades 30d</span>
-          <span class="stat-value" id="stat-trades">--</span>
-        </div>
-        <span class="stat-divider"></span>
-        <div class="stat-item">
-          <span class="stat-label">Precio mediano del último día</span>
-          <span class="stat-value" id="stat-price">--</span>
-        </div>
+        <figure class="market-visual">
+          <svg class="mk-svg" viewBox="0 0 520 300" aria-hidden="true" focusable="false">
+          <line class="mk-grid" x1="16" y1="34.0" x2="504" y2="34.0"/>
+          <line class="mk-grid" x1="16" y1="88.0" x2="504" y2="88.0"/>
+          <line class="mk-grid" x1="16" y1="142.0" x2="504" y2="142.0"/>
+          <line class="mk-grid" x1="16" y1="196.0" x2="504" y2="196.0"/>
+          <g class="mk-candle mk-down" style="--i:0"><line x1="40.9" y1="124.2" x2="40.9" y2="140.3"/><rect x="33.2" y="128.0" width="15.5" height="9.7" rx="1.5"/></g>
+          <g class="mk-candle mk-up" style="--i:1"><line x1="66.7" y1="117.3" x2="66.7" y2="139.8"/><rect x="58.9" y="123.1" width="15.5" height="14.6" rx="1.5"/></g>
+          <g class="mk-candle mk-down" style="--i:2"><line x1="92.4" y1="118.0" x2="92.4" y2="135.2"/><rect x="84.7" y="123.1" width="15.5" height="8.1" rx="1.5"/></g>
+          <g class="mk-candle mk-down" style="--i:3"><line x1="118.2" y1="129.2" x2="118.2" y2="152.3"/><rect x="110.5" y="131.2" width="15.5" height="16.2" rx="1.5"/></g>
+          <g class="mk-candle mk-up" style="--i:4"><line x1="144.0" y1="139.1" x2="144.0" y2="151.8"/><rect x="136.3" y="140.9" width="15.5" height="6.5" rx="1.5"/></g>
+          <g class="mk-candle mk-down" style="--i:5"><line x1="169.8" y1="138.8" x2="169.8" y2="152.8"/><rect x="162.0" y="140.9" width="15.5" height="9.7" rx="1.5"/></g>
+          <g class="mk-candle mk-up" style="--i:6"><line x1="195.6" y1="130.1" x2="195.6" y2="157.6"/><rect x="187.8" y="134.4" width="15.5" height="16.2" rx="1.5"/></g>
+          <g class="mk-candle mk-up" style="--i:7"><line x1="221.3" y1="117.4" x2="221.3" y2="137.5"/><rect x="213.6" y="119.9" width="15.5" height="14.6" rx="1.5"/></g>
+          <g class="mk-candle mk-down" style="--i:8"><line x1="247.1" y1="114.2" x2="247.1" y2="134.1"/><rect x="239.4" y="119.9" width="15.5" height="6.5" rx="1.5"/></g>
+          <g class="mk-candle mk-up" style="--i:9"><line x1="272.9" y1="106.4" x2="272.9" y2="130.5"/><rect x="265.2" y="111.8" width="15.5" height="14.6" rx="1.5"/></g>
+          <g class="mk-candle mk-down" style="--i:10"><line x1="298.7" y1="103.8" x2="298.7" y2="118.5"/><rect x="290.9" y="111.8" width="15.5" height="4.9" rx="1.5"/></g>
+          <g class="mk-candle mk-up" style="--i:11"><line x1="324.4" y1="91.6" x2="324.4" y2="120.1"/><rect x="316.7" y="98.8" width="15.5" height="17.8" rx="1.5"/></g>
+          <g class="mk-candle mk-down" style="--i:12"><line x1="350.2" y1="96.2" x2="350.2" y2="107.7"/><rect x="342.5" y="98.8" width="15.5" height="6.5" rx="1.5"/></g>
+          <g class="mk-candle mk-up" style="--i:13"><line x1="376.0" y1="85.5" x2="376.0" y2="112.2"/><rect x="368.3" y="89.1" width="15.5" height="16.2" rx="1.5"/></g>
+          <g class="mk-candle mk-down" style="--i:14"><line x1="401.8" y1="86.3" x2="401.8" y2="100.9"/><rect x="394.0" y="89.1" width="15.5" height="6.5" rx="1.5"/></g>
+          <g class="mk-candle mk-up" style="--i:15"><line x1="427.6" y1="73.6" x2="427.6" y2="99.6"/><rect x="419.8" y="79.4" width="15.5" height="16.2" rx="1.5"/></g>
+          <g class="mk-candle mk-up" style="--i:16"><line x1="453.3" y1="64.5" x2="453.3" y2="81.4"/><rect x="445.6" y="69.6" width="15.5" height="9.7" rx="1.5"/></g>
+          <g class="mk-candle mk-down" style="--i:17"><line x1="479.1" y1="67.6" x2="479.1" y2="79.1"/><rect x="471.4" y="69.6" width="15.5" height="6.5" rx="1.5"/></g>
+          <polyline class="mk-line" pathLength="1" points="40.9,132.8 66.7,130.4 92.4,127.1 118.2,139.3 144.0,144.2 169.8,145.8 195.6,142.5 221.3,127.2 247.1,123.1 272.9,119.0 298.7,114.2 324.4,107.7 350.2,102.0 376.0,97.2 401.8,92.3 427.6,87.5 453.3,74.5 479.1,72.9"/>
+          <circle class="mk-dot" cx="479.1" cy="72.9" r="4"/>
+          <line class="mk-grid" x1="16" y1="284" x2="504" y2="284"/>
+          <path class="mk-bid" d="M16,284 L16,228 C117,232 208,262 254,284 Z"/><path class="mk-ask" d="M266,284 C312,266 403,236 504,224 L504,284 Z"/>
+          <line class="mk-spread" x1="260" y1="218" x2="260" y2="284"/>
+          </svg>
+        </figure>
       </div>
-      <div class="chart-container fade-in">
-        <canvas id="premium-chart"></canvas>
-        <div class="chart-tooltip" id="chart-tooltip"></div>
-      </div>
-      <div class="payment-ranking fade-in" id="payment-ranking"></div>
-      <p class="market-updated" id="market-updated"></p>
+
       <div class="market-refs fade-in">
-        <a href="https://mostro.world/" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-          Observatorio de la red: ordenes y volumen de toda la red Mostro
+        <a class="market-ref" href="https://mostro.world/" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          <span>
+            <strong>Observatorio de la red</strong>
+            <span>Órdenes y volumen de todos los nodos Mostro, no solo de NostroMostro.</span>
+          </span>
         </a>
-        <a href="https://status.mostro.network/" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-          Estado de las instancias: disponibilidad e incidencias
+        <a class="market-ref" href="https://status.mostro.network/" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          <span>
+            <strong>Estado de las instancias</strong>
+            <span>Disponibilidad e incidencias de cada nodo Mostro.</span>
+          </span>
         </a>
       </div>
     </div>
@@ -440,6 +482,5 @@
   </footer>
 
   <script src="js/main.js"></script>
-  <script src="js/premiums.js"></script>
 </body>
 </html>
